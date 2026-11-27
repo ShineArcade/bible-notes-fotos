@@ -1,1 +1,222 @@
-{"version":1,"n":1599,"bytes":265853622,"series":[{"id":"beginnings","n":20,"bytes":3185332,"sha256":"c015d3ef09954cc37c09c73b6bc2ab8932e26feef7b36fe08158aa9c9b8b465b"},{"id":"abraham","n":21,"bytes":3594195,"sha256":"c97fd0a86d86190ef302c9cbd47cf8e1b7ce07ced509d04da2c30b43b7042806"},{"id":"jacob","n":19,"bytes":3353925,"sha256":"8208735be53870a2bc5bd6c787eca1cad7738fdf4f5250c533cd6618cfd12708"},{"id":"joseph","n":26,"bytes":4712243,"sha256":"a56fecf34e975dded0b6bae8aa36be7d5c45668c349a65cf8a6e13c24fa2d710"},{"id":"moses-and-the-exodus","n":75,"bytes":12078527,"sha256":"d99cd131c38fc37a89b006a44fef2b151cb0a7613233c7d1940c198174c127a5"},{"id":"the-promised-land","n":18,"bytes":3340487,"sha256":"444506069d4ad357f35452997552401abc0d444249855678efdafb55403e961b"},{"id":"the-judges","n":25,"bytes":4022667,"sha256":"17d72547fb7ecbca9d33de22c0f1e560f2bd76ffebf74471e5b2fce030381a5d"},{"id":"ruth","n":8,"bytes":1315866,"sha256":"71f2d3b9443f1500324c1a76629a5302173e2797e36be4b74cb9e2243b261e05"},{"id":"samuel-and-saul","n":17,"bytes":2640486,"sha256":"eaf3aa257f70a50e95d71688f0421c010669402c4a65914670038b8ca409ad67"},{"id":"david","n":55,"bytes":8795351,"sha256":"1cba6942086af9c5bc3ee0ca28e3b4f5362188a1b5f386b4f92b39feb049d6ef"},{"id":"solomon","n":14,"bytes":2094617,"sha256":"d37610aa7b2a7dc5c1de03180e71ba3d93b894062eba0e2358ec0ddbe63dc015"},{"id":"elijah-and-elisha","n":48,"bytes":7620621,"sha256":"9a39de9af3028108c025ff9c9890f871328537cbda98038ccbee6d01e2e5d89d"},{"id":"the-last-kings","n":22,"bytes":3252950,"sha256":"4ebbf236a1251bad3db0b988e00549ee5fe4b6ce353e002b041b737badf0cabe"},{"id":"daniel","n":23,"bytes":3755816,"sha256":"76c18c02df47de733e45ea88dd07ce0fd65c75de9e3580a6a7be0f4b69f6dee3"},{"id":"esther","n":25,"bytes":4701568,"sha256":"9067e9695e63be28601ed2db60567bc1a3e582b789adbbfc1d737ca506248179"},{"id":"job","n":11,"bytes":1887028,"sha256":"e53cae56a9d785a4240c047d911288c87ff7a8ca718d254fdb176821043a83af"},{"id":"the-return","n":20,"bytes":3522581,"sha256":"a6e96804b3a5f13759854d4306fc67e0bdf146c6e44185dbbc751ccc61595115"},{"id":"genesis-more-stories","n":53,"bytes":9470412,"sha256":"af3f90ce6fa51cb00d930f4b67cd3f379e0670820c80a53a06b43443a371c87d"},{"id":"in-the-wilderness-more-stories","n":41,"bytes":6311169,"sha256":"bfd5780c85db2f70693daa07c80ef9c9b0debba0d658846ed93b6ff6ff9c6e23"},{"id":"judges-and-kings-more-stories","n":52,"bytes":8588611,"sha256":"5e815b6d6d4a16debf34f74f82b623da673933547ccfafce44ccca0f84f12da0"},{"id":"david-solomon-and-the-kings-more-stories","n":81,"bytes":12766260,"sha256":"c89a4dc6046705223910f866109470003b480228ea0da00fb7c5fa3c2eca4696"},{"id":"the-kings-of-israel-and-judah-more-stories","n":65,"bytes":10426384,"sha256":"5c81a490db70b1ebdb994e21feeee2a30dccb21a20a1dcb04a1732a93dee6e72"},{"id":"prophets-and-exile-more-stories","n":94,"bytes":15939320,"sha256":"468682ba213483214a79fcd5a18d1fb819482e50de56f1f9a8d67d1c05eb3f38"},{"id":"psalms","n":150,"bytes":25269190,"sha256":"fc8a8884c834d7e445f505b6a71d35f9167225fd4cb22446955c0836d86b9e36"},{"id":"proverbs","n":39,"bytes":6960692,"sha256":"01a2c48bd652b8539cc72df292e4cc6641d4adb201e8e936a062abfe2e78f58b"},{"id":"the-life-of-jesus","n":120,"bytes":18993664,"sha256":"b41279e370d3df181203ce910d1ce8c7dc470799033b132339d3e2e4d3c46520"},{"id":"jesus-teaches","n":101,"bytes":17488102,"sha256":"463cdb3530ef34704b049c75ad6297b03c1d0c304e8b1841c19f8121be376e95"},{"id":"the-beginnings","n":31,"bytes":4947821,"sha256":"cef1de2df8a6e5f74a9e6e2bd03454e611eec721aeda7105ffbe988c0e49efbd"},{"id":"the-miracles-of-jesus","n":39,"bytes":6301851,"sha256":"79ec083475733f56161935c3db8bec2a16b52fed065601a8cf05e89c962ceded"},{"id":"meeting-jesus","n":23,"bytes":4207827,"sha256":"9d2c2be950d0513751fa7858f8ad39c0b78535fe0f571083c56dc246fa9d4cf0"},{"id":"the-parables-of-jesus","n":48,"bytes":8411598,"sha256":"55fc9d899a95ad2001136cca00ab115465a64879d16557eb479bcf2e162f5aa7"},{"id":"the-last-days-of-jesus","n":48,"bytes":7159060,"sha256":"386b4000ac4f4a1f3ddf3fab48f1bb841cd8f753dbb322e32f65e14c21be59d8"},{"id":"the-acts-of-the-apostles","n":72,"bytes":12049080,"sha256":"116a515a58f2d0019042df2c9c559424cacc0b97b49d2a71481250ad64545b25"},{"id":"the-gospels-more-stories","n":107,"bytes":18681981,"sha256":"974fd5e3e341cccad3cd9361a1b905db3ee425c10eceff1b30bc44a7b4686f29"},{"id":"acts-more-stories","n":59,"bytes":9779031,"sha256":"cdebc3e66a82c339152cb017fbf48495e14274da1a6eaf99385a45be92166a87"}],"mapas":{"n":682,"bytes":26359224,"sha256":"1822fee06a11fcb613834fa1a610f9432210f16019a80d791a6b9cf31f78a237"}}
+{
+ "version": 1,
+ "n": 2846,
+ "bytes": 490448470,
+ "series": [
+  {
+   "id": "beginnings",
+   "n": 45,
+   "bytes": 8212008,
+   "sha256": "e00053a89754add4b2a00fbe449e9ec9c45d3d4b866b2b745d177ebcea81bc01"
+  },
+  {
+   "id": "abraham",
+   "n": 56,
+   "bytes": 10828146,
+   "sha256": "7840864bcd4d61fc6f2e72bb988f94b946078b29322c35326c58f9420c25179a"
+  },
+  {
+   "id": "jacob",
+   "n": 47,
+   "bytes": 8536208,
+   "sha256": "7526b56b714b8934091aeb751b37d4d13b516e3dcefb6b4a3e03385637216de2"
+  },
+  {
+   "id": "joseph",
+   "n": 43,
+   "bytes": 7526586,
+   "sha256": "73f46c36932e76d103aab4a3d24f91ac2256cc489ed43cb0a53c21ed900156ef"
+  },
+  {
+   "id": "moses-and-the-exodus",
+   "n": 163,
+   "bytes": 27356731,
+   "sha256": "27d1ed692f119a2439df39497e8ff50bbf7ba18acec2cee24136d1d1f632e697"
+  },
+  {
+   "id": "the-promised-land",
+   "n": 39,
+   "bytes": 6792445,
+   "sha256": "6a8ad95311eafda1dab5d5c97568fcac1465e8a0b14dac0c4cb909d48e545fa2"
+  },
+  {
+   "id": "the-judges",
+   "n": 79,
+   "bytes": 13492151,
+   "sha256": "7d379d11d96b1e7f4ad040a23ca251f572134f3c66ffc912d387048c6e114100"
+  },
+  {
+   "id": "ruth",
+   "n": 16,
+   "bytes": 2893127,
+   "sha256": "20bd8dd3008514013270ac9d5e9cc80b16574cec589c0dc4c03ad84d7de4a8bd"
+  },
+  {
+   "id": "samuel-and-saul",
+   "n": 43,
+   "bytes": 7448596,
+   "sha256": "b99c86f802f3548ea98eedc0c187b17ef1afa329e53c39bdc92d19aafd1877da"
+  },
+  {
+   "id": "david",
+   "n": 125,
+   "bytes": 21759940,
+   "sha256": "4c360b0fd31b6d603878c8765e6ef0ed0b4036d7f8ca69a220e4ab19b6c4c54c"
+  },
+  {
+   "id": "solomon",
+   "n": 17,
+   "bytes": 2593134,
+   "sha256": "eee3b5b3bd2c3efceb5e4bad863d4288e2fe2a27a91489dc81ed03ab655161e9"
+  },
+  {
+   "id": "elijah-and-elisha",
+   "n": 69,
+   "bytes": 10785469,
+   "sha256": "6ac0835db38148e2dc1fd71dd3b6a3d839459c2feb853791b4cc5ba26a551e7e"
+  },
+  {
+   "id": "the-last-kings",
+   "n": 24,
+   "bytes": 3631467,
+   "sha256": "e7e865b1b1b3a7138342eb99dcaf7d7f99795b259f2ef798642acfbb62b4f003"
+  },
+  {
+   "id": "daniel",
+   "n": 41,
+   "bytes": 6338180,
+   "sha256": "bfa001c48b1b2f221b5c0ae49224716603c1712abc1896627b887392e2340eb7"
+  },
+  {
+   "id": "esther",
+   "n": 51,
+   "bytes": 9752898,
+   "sha256": "8731cc414ae015be15bfe7de45c0c6d019cef1b4a946bb82baa3b496cc6624a7"
+  },
+  {
+   "id": "job",
+   "n": 20,
+   "bytes": 3176520,
+   "sha256": "1871001b71ba53a2780b2d288475bdbd4ec16a60d72c2ffb909c2eba9440efa9"
+  },
+  {
+   "id": "the-return",
+   "n": 35,
+   "bytes": 6324769,
+   "sha256": "a7adb3a3fd8ecffe52f7a47db1eb92c9ea5912976e7d99b77bb2a4dd99b0fe2c"
+  },
+  {
+   "id": "genesis-more-stories",
+   "n": 120,
+   "bytes": 22748931,
+   "sha256": "70d32f23791dba9ca2626c61abc1803f3f28f249fb31944301f5ced889780ffd"
+  },
+  {
+   "id": "in-the-wilderness-more-stories",
+   "n": 116,
+   "bytes": 19182762,
+   "sha256": "eceefad5f1e64755b005da4888a3b9f20c2123985cd1c51d9d89826f0c2e57df"
+  },
+  {
+   "id": "judges-and-kings-more-stories",
+   "n": 185,
+   "bytes": 33367869,
+   "sha256": "b62486ea5423462b712611224b1867abbdd05ff4284529b75a74cf95989f11f8"
+  },
+  {
+   "id": "david-solomon-and-the-kings-more-stories",
+   "n": 166,
+   "bytes": 26521557,
+   "sha256": "8684870dfc0206b472d990a0cd534bc287fd5bc09d214af4514945d487aaf652"
+  },
+  {
+   "id": "the-kings-of-israel-and-judah-more-stories",
+   "n": 125,
+   "bytes": 21499720,
+   "sha256": "24f952679ea43c36555d37bc3a2d1d022b3948871907416ab6fa07a28c1f95a5"
+  },
+  {
+   "id": "prophets-and-exile-more-stories",
+   "n": 180,
+   "bytes": 30308434,
+   "sha256": "36769a9846403a401d24d6561647e2782b237b30da8d069bd20562286418bcf1"
+  },
+  {
+   "id": "psalms",
+   "n": 150,
+   "bytes": 25269190,
+   "sha256": "fc8a8884c834d7e445f505b6a71d35f9167225fd4cb22446955c0836d86b9e36"
+  },
+  {
+   "id": "proverbs",
+   "n": 39,
+   "bytes": 6960692,
+   "sha256": "01a2c48bd652b8539cc72df292e4cc6641d4adb201e8e936a062abfe2e78f58b"
+  },
+  {
+   "id": "the-life-of-jesus",
+   "n": 257,
+   "bytes": 42538781,
+   "sha256": "654004582d5a29a5d96d3438a1dd4e92bb9edbbfe118caebd8fb92b02e62202e"
+  },
+  {
+   "id": "jesus-teaches",
+   "n": 163,
+   "bytes": 29841901,
+   "sha256": "093dfb8cedf194fb334fd0cf48c4bcedb738834ecc91236d0c10846f74206d90"
+  },
+  {
+   "id": "the-beginnings",
+   "n": 71,
+   "bytes": 12837031,
+   "sha256": "50c1b2dd9489d728b038cc496caa7d93dfe236d5a0f23aea817ad78a5da6fea0"
+  },
+  {
+   "id": "the-miracles-of-jesus",
+   "n": 99,
+   "bytes": 17901096,
+   "sha256": "4fc3e62df1de62d67c95a519b662345b90a05c972f338bd477cabd108427d481"
+  },
+  {
+   "id": "meeting-jesus",
+   "n": 52,
+   "bytes": 9104869,
+   "sha256": "9af73c4ee3f0752a2d1da63544ad36c99063f6748cc1cd310a7deef95eb54ef7"
+  },
+  {
+   "id": "the-parables-of-jesus",
+   "n": 90,
+   "bytes": 16012144,
+   "sha256": "c7f4003dd8d6519f07ca889224e6b0ffd9a1295e8d4d7e947a05d9c02613237b"
+  },
+  {
+   "id": "the-last-days-of-jesus",
+   "n": 89,
+   "bytes": 14089162,
+   "sha256": "67e1f7946808480d139eeb75cc01302f1d75c92e4d44a1176f781f646786955b"
+  },
+  {
+   "id": "the-acts-of-the-apostles",
+   "n": 72,
+   "bytes": 12049080,
+   "sha256": "116a515a58f2d0019042df2c9c559424cacc0b97b49d2a71481250ad64545b25"
+  },
+  {
+   "id": "the-gospels-more-stories",
+   "n": 227,
+   "bytes": 40653213,
+   "sha256": "58e523f89d7a70691ef007647d6987bf5ba58893c8986b264b6768928ff4eb2e"
+  },
+  {
+   "id": "acts-more-stories",
+   "n": 59,
+   "bytes": 9779031,
+   "sha256": "cdebc3e66a82c339152cb017fbf48495e14274da1a6eaf99385a45be92166a87"
+  }
+ ],
+ "mapas": {
+  "n": 682,
+  "bytes": 26359224,
+  "sha256": "1822fee06a11fcb613834fa1a610f9432210f16019a80d791a6b9cf31f78a237"
+ }
+}
