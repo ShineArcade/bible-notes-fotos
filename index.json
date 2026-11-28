@@ -1,13 +1,13 @@
 {
  "version": 1,
- "n": 2846,
- "bytes": 490448470,
+ "n": 2848,
+ "bytes": 490906485,
  "series": [
   {
    "id": "beginnings",
-   "n": 45,
-   "bytes": 8212008,
-   "sha256": "e00053a89754add4b2a00fbe449e9ec9c45d3d4b866b2b745d177ebcea81bc01"
+   "n": 47,
+   "bytes": 8670023,
+   "sha256": "a603d645230de4b50cfc13b533a8d3f0b7c1bd1fee71895a1815a8c8a03ff3ab"
   },
   {
    "id": "abraham",
