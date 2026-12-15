@@ -1,7 +1,7 @@
 {
  "version": 1,
- "n": 2848,
- "bytes": 490906485,
+ "n": 2956,
+ "bytes": 507416274,
  "series": [
   {
    "id": "beginnings",
@@ -212,6 +212,18 @@
    "n": 59,
    "bytes": 9779031,
    "sha256": "cdebc3e66a82c339152cb017fbf48495e14274da1a6eaf99385a45be92166a87"
+  },
+  {
+   "id": "the-letter-to-the-romans",
+   "n": 47,
+   "bytes": 7143751,
+   "sha256": "250d38f11ad479904acdbd0c9fb8b5ac3b7886800108d014696d0380e67fe369"
+  },
+  {
+   "id": "revelation",
+   "n": 61,
+   "bytes": 9366038,
+   "sha256": "16d4f8b43b9c800811226f2b6ac2d4acc9688353acb84b8adccf0601dd0b9e42"
   }
  ],
  "mapas": {
