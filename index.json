@@ -1,7 +1,7 @@
 {
  "version": 1,
- "n": 2956,
- "bytes": 508025044,
+ "n": 2968,
+ "bytes": 510199206,
  "series": [
   {
    "id": "beginnings",
@@ -137,9 +137,9 @@
   },
   {
    "id": "prophets-and-exile-more-stories",
-   "n": 180,
-   "bytes": 30061922,
-   "sha256": "24b38de01dabe9263b47bdecdc4ee7f0fcc19b243ffec798e945de2fbbd7e473"
+   "n": 183,
+   "bytes": 30676103,
+   "sha256": "a9f3835d041b8fa5d8e6010f37ac00776c84d9b868a024adff9ae0a23b69c832"
   },
   {
    "id": "psalms",
@@ -155,9 +155,9 @@
   },
   {
    "id": "the-life-of-jesus",
-   "n": 257,
-   "bytes": 42587544,
-   "sha256": "45270a16603ff3a67b6a2e588a5f8ce2fe13f1c0543fdf12759af98d5b8d501b"
+   "n": 263,
+   "bytes": 43534069,
+   "sha256": "06ea09e175a59f87193da6cc0c3c2dc20f7525df2c3d7ab351d5c2b74c7fe25c"
   },
   {
    "id": "jesus-teaches",
@@ -197,9 +197,9 @@
   },
   {
    "id": "the-acts-of-the-apostles",
-   "n": 72,
-   "bytes": 12426234,
-   "sha256": "472044b1c039357fbbee85f916eec6c723c92caeecc241879176c1ba9a26ddce"
+   "n": 73,
+   "bytes": 12590466,
+   "sha256": "4c483163cf93884b2c49bf9ef719eaea078956ead7fc20b741b31c370a73db51"
   },
   {
    "id": "the-gospels-more-stories",
@@ -209,9 +209,9 @@
   },
   {
    "id": "acts-more-stories",
-   "n": 59,
-   "bytes": 9862824,
-   "sha256": "7cd4f64f223515b01683474395fb4e3ac998bfea7f7e5bd5ab315d8d9593f702"
+   "n": 61,
+   "bytes": 10312048,
+   "sha256": "b2488fb2be704fdedf9b7b010f2aa95160e7e8b79c79ac92a954ff879b3df53d"
   },
   {
    "id": "the-letter-to-the-romans",
