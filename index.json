@@ -1,7 +1,7 @@
 {
  "version": 1,
  "n": 2956,
- "bytes": 507416274,
+ "bytes": 508025044,
  "series": [
   {
    "id": "beginnings",
@@ -18,14 +18,14 @@
   {
    "id": "jacob",
    "n": 47,
-   "bytes": 8536208,
-   "sha256": "7526b56b714b8934091aeb751b37d4d13b516e3dcefb6b4a3e03385637216de2"
+   "bytes": 8548564,
+   "sha256": "541085b1fc80913d2150ef6db0152af1ca1e45f45d29c4e5991100f2742e9c84"
   },
   {
    "id": "joseph",
    "n": 43,
-   "bytes": 7526586,
-   "sha256": "73f46c36932e76d103aab4a3d24f91ac2256cc489ed43cb0a53c21ed900156ef"
+   "bytes": 7546557,
+   "sha256": "6f84ffb3997799466ace9e82d60b6df5cc2ecaba53e93632643ad30e43dfb941"
   },
   {
    "id": "moses-and-the-exodus",
@@ -36,8 +36,8 @@
   {
    "id": "the-promised-land",
    "n": 39,
-   "bytes": 6792445,
-   "sha256": "6a8ad95311eafda1dab5d5c97568fcac1465e8a0b14dac0c4cb909d48e545fa2"
+   "bytes": 6811042,
+   "sha256": "b3bd443a98f340c39f7a7f97079a086ffc93ea70f27bfe34c3ff5466192f199c"
   },
   {
    "id": "the-judges",
@@ -90,8 +90,8 @@
   {
    "id": "esther",
    "n": 51,
-   "bytes": 9752898,
-   "sha256": "8731cc414ae015be15bfe7de45c0c6d019cef1b4a946bb82baa3b496cc6624a7"
+   "bytes": 9764960,
+   "sha256": "9d28a9a870ab1a2d6caec37899d886e8890efd2ddf42b1aa6b3f50b7795124fb"
   },
   {
    "id": "job",
@@ -114,8 +114,8 @@
   {
    "id": "in-the-wilderness-more-stories",
    "n": 116,
-   "bytes": 19182762,
-   "sha256": "eceefad5f1e64755b005da4888a3b9f20c2123985cd1c51d9d89826f0c2e57df"
+   "bytes": 19208541,
+   "sha256": "2b54d9f14944bb83194ee6b2fb0cc50bad0ca622c4e04fa381d533274a2b3220"
   },
   {
    "id": "judges-and-kings-more-stories",
@@ -126,38 +126,38 @@
   {
    "id": "david-solomon-and-the-kings-more-stories",
    "n": 166,
-   "bytes": 26521557,
-   "sha256": "8684870dfc0206b472d990a0cd534bc287fd5bc09d214af4514945d487aaf652"
+   "bytes": 26540369,
+   "sha256": "4bdfab64bc24eef12e7552eab60d935c84785742dd5b8071cccd5686e81014f7"
   },
   {
    "id": "the-kings-of-israel-and-judah-more-stories",
    "n": 125,
-   "bytes": 21499720,
-   "sha256": "24f952679ea43c36555d37bc3a2d1d022b3948871907416ab6fa07a28c1f95a5"
+   "bytes": 21556370,
+   "sha256": "8889891632c2cccccf7fd5c561c1ec3d9d1b65b018c8eedd7cf914eddaeb6d85"
   },
   {
    "id": "prophets-and-exile-more-stories",
    "n": 180,
-   "bytes": 30308434,
-   "sha256": "36769a9846403a401d24d6561647e2782b237b30da8d069bd20562286418bcf1"
+   "bytes": 30061922,
+   "sha256": "24b38de01dabe9263b47bdecdc4ee7f0fcc19b243ffec798e945de2fbbd7e473"
   },
   {
    "id": "psalms",
    "n": 150,
-   "bytes": 25269190,
-   "sha256": "fc8a8884c834d7e445f505b6a71d35f9167225fd4cb22446955c0836d86b9e36"
+   "bytes": 25378903,
+   "sha256": "eda2c131ce5df007d362626df5374657af8b7bf427e0d192ee3299de10c80e57"
   },
   {
    "id": "proverbs",
    "n": 39,
-   "bytes": 6960692,
-   "sha256": "01a2c48bd652b8539cc72df292e4cc6641d4adb201e8e936a062abfe2e78f58b"
+   "bytes": 6998781,
+   "sha256": "f7f24e7919606d11179b65e565939cd3b26f48873506a343cb3b5f0ebbf8b828"
   },
   {
    "id": "the-life-of-jesus",
    "n": 257,
-   "bytes": 42538781,
-   "sha256": "654004582d5a29a5d96d3438a1dd4e92bb9edbbfe118caebd8fb92b02e62202e"
+   "bytes": 42587544,
+   "sha256": "45270a16603ff3a67b6a2e588a5f8ce2fe13f1c0543fdf12759af98d5b8d501b"
   },
   {
    "id": "jesus-teaches",
@@ -186,38 +186,38 @@
   {
    "id": "the-parables-of-jesus",
    "n": 90,
-   "bytes": 16012144,
-   "sha256": "c7f4003dd8d6519f07ca889224e6b0ffd9a1295e8d4d7e947a05d9c02613237b"
+   "bytes": 15965570,
+   "sha256": "b2e06dac599865edec814f94995760fb7d8727476397e57c8750f67f04d311a5"
   },
   {
    "id": "the-last-days-of-jesus",
    "n": 89,
-   "bytes": 14089162,
-   "sha256": "67e1f7946808480d139eeb75cc01302f1d75c92e4d44a1176f781f646786955b"
+   "bytes": 14108985,
+   "sha256": "e3e4620f310e0baccfc1e4785057c4f7a627b705cfa2ae448940abe57b06e3da"
   },
   {
    "id": "the-acts-of-the-apostles",
    "n": 72,
-   "bytes": 12049080,
-   "sha256": "116a515a58f2d0019042df2c9c559424cacc0b97b49d2a71481250ad64545b25"
+   "bytes": 12426234,
+   "sha256": "472044b1c039357fbbee85f916eec6c723c92caeecc241879176c1ba9a26ddce"
   },
   {
    "id": "the-gospels-more-stories",
    "n": 227,
-   "bytes": 40653213,
-   "sha256": "58e523f89d7a70691ef007647d6987bf5ba58893c8986b264b6768928ff4eb2e"
+   "bytes": 40663075,
+   "sha256": "69d152eeaf42a67bb4a44e0f289f36eb701131ab551c0b85cb02dc42fc5e2de0"
   },
   {
    "id": "acts-more-stories",
    "n": 59,
-   "bytes": 9779031,
-   "sha256": "cdebc3e66a82c339152cb017fbf48495e14274da1a6eaf99385a45be92166a87"
+   "bytes": 9862824,
+   "sha256": "7cd4f64f223515b01683474395fb4e3ac998bfea7f7e5bd5ab315d8d9593f702"
   },
   {
    "id": "the-letter-to-the-romans",
    "n": 47,
-   "bytes": 7143751,
-   "sha256": "250d38f11ad479904acdbd0c9fb8b5ac3b7886800108d014696d0380e67fe369"
+   "bytes": 7214006,
+   "sha256": "197d97193274ab84432c86e7431e107226f3dc33f46fed71d48fcfe7afafb9dc"
   },
   {
    "id": "revelation",
