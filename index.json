@@ -1,7 +1,7 @@
 {
  "version": 1,
  "n": 2968,
- "bytes": 510199206,
+ "bytes": 510213277,
  "series": [
   {
    "id": "beginnings",
@@ -156,8 +156,8 @@
   {
    "id": "the-life-of-jesus",
    "n": 263,
-   "bytes": 43534069,
-   "sha256": "06ea09e175a59f87193da6cc0c3c2dc20f7525df2c3d7ab351d5c2b74c7fe25c"
+   "bytes": 43548140,
+   "sha256": "2349978fff7af7f31038377e52e372a2c04f02ba41e98a7264705abe7796843c"
   },
   {
    "id": "jesus-teaches",
